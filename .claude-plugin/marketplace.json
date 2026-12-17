@@ -1,0 +1,14 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "ai-agent-builder",
+  "description": "Local marketplace for the ai-agent-builder plugin.",
+  "owner": { "name": "Piratesshield" },
+  "plugins": [
+    {
+      "name": "ai-agent-builder",
+      "description": "Design, build, orchestrate and evaluate agentic systems.",
+      "source": "./",
+      "category": "development"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+
+# macOS
+.DS_Store
+._*
+
+# Claude Code plugin cache (not source)
+.in_use
+
+# Local test scratch
+/scratch/
+/tmp/
+*.local.md

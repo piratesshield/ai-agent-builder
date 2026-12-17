@@ -1,0 +1,7 @@
+{
+  "name": "ai-agent-builder",
+  "version": "0.1.1",
+  "description": "AI Engineer / Architect / Agent Builder in one plugin: skills for authoring sub-agent skills, harness and loop design, MCP/tool building, multi-agent orchestration, and agent evals, plus an ai-architect agent and /build-agent command.",
+  "author": { "name": "Piratesshield" },
+  "keywords": ["agents", "mcp", "orchestration", "evals", "skills", "architecture"]
+}
